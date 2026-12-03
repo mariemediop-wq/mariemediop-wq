@@ -14,6 +14,14 @@
 
 ---
 
+## 🏆 Compétitions Data Science & IA
+
+| Compétition | Description & Approche | Technologies |
+| :--- | :--- | :--- |
+| 🎯 [MM-CTR Challenge (WWW 2025)](https://github.com) | Prédiction multimodale de taux de clic en cascade (Autoencodeur Texte/Image & DIN_Cross) | Python, PyTorch, FuxiCTR, Google Colab |
+
+---
+
 ## 🛠️ Technologies & Compétences
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white)
