@@ -18,7 +18,8 @@
 
 | Compétition | Description & Approche | Technologies |
 | :--- | :--- | :--- |
-| 🎯 [MM-CTR Challenge (WWW 2025)](https://github.com) | Prédiction multimodale de taux de clic en cascade (Autoencodeur Texte/Image & DIN_Cross) | Python, PyTorch, FuxiCTR, Google Colab |
+| 🎯
+| 🎯 [MM-CTR Challenge (WWW 2025)](/mariemediop-wq/MM-CTR-Challenge-WWW2025) | Prédiction multimodale de taux de clic en cascade (Autoencodeur Texte/Image & DIN_Cross) | Python, PyTorch, FuxiCTR, Google Colab |
 
 ---
 
