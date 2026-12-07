@@ -1,7 +1,7 @@
 # 👋 Bonjour, je suis Marieme Diop
 
 🎓 Étudiante en Master BDSI (Big Data et Systèmes Intelligents)
-📍 Faculté des Sciences Dhar El Mahraz — Université Sidi Mohamed Ben Abdellah, Fès
+📍 Faculté des Sciences Dhar El Mahraz de l' Université Sidi Mohamed Ben Abdellah, Fès
 
 ---
 
