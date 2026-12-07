@@ -19,6 +19,7 @@
 | Compétition | Description & Approche | Technologies |
 | :--- | :--- | :--- |
 | 🎯 [MM-CTR Challenge (WWW 2025)](https://github.com/mariemediop-wq/MM-CTR-Challenge-WWW2025) | Prédiction multimodale de taux de clic en cascade (Autoencodeur Texte/Image & DIN_Cross) | Python, PyTorch, FuxiCTR, Google Colab |
+| 🎯 [OTTO-Multi-Objective-Recommender-System](https://github.com/mariemediop-wq/OTTO-Multi-Objective-Recommender-System) | Système de recommandation e-commerce multi-objectifs (Clics, Paniers, Commandes) par graphe de co-visitation et classement hybride | Python, kaggle , Matplotlib, Pandas |
 
 ---
 
